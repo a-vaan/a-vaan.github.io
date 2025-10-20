@@ -6,6 +6,7 @@
 ## 🎓 Education
 **Brigham Young University** — *Bachelor of Computer Science*  
 📅 **Graduation:** 2027  
+🎓 **GPA:** 4.0  
 📚 **Relevant Courses:** CS110, CS111, CS235, CS236, CS240, CS256, CS260, CS262, and CS324  
 🏆 **Achievements:**
 - Awarded academic full-tuition scholarship (2022–2023, 2023–2024, 2024–2025, 2025–2026)
@@ -33,7 +34,7 @@
 ---
 
 ### **Orem Eye Clinic, Orem, UT**  
-*Head Medical Biller & Head Technician, Scribe* — *Feb 2022–July 2023*  
+*Head Medical Biller & Head Technician, Scribe* — *Feb 2022–Jul 2023*  
 - Supervised all billing and insurance operations  
 - Coordinated doctor schedules and provided training for new employees  
 - Ensured accuracy and timeliness for patient medical claims  
@@ -41,14 +42,18 @@
 ---
 
 ## 🧠 Skills
-<div align="center">
-
-| Languages & Tools | Cloud & Frameworks | Soft Skills |
-|--------------------|--------------------|-------------|
-| JavaScript, TypeScript, Python, C++, Java | AWS, CDK, Lambda, OpenSearch | Attention to detail |
-| HTML, CSS, Git, Bitbucket, Jira | DynamoDB, REST APIs | Rapid learning, teamwork |
-
-</div>
+<table align="center">
+  <tr>
+    <th>Languages & Tools</th>
+    <th>Cloud & Frameworks</th>
+    <th>Soft Skills</th>
+  </tr>
+  <tr>
+    <td>JavaScript, TypeScript, Python, C++, Java, HTML, CSS, Git</td>
+    <td>AWS, CDK, Lambda, OpenSearch, DynamoDB, REST APIs</td>
+    <td>Attention to detail, Rapid learning, Teamwork</td>
+  </tr>
+</table>
 
 ---
 
@@ -71,8 +76,8 @@
 
 <p align="center">
   <a href="mailto:andrewvv@byu.edu"><img src="https://img.shields.io/badge/Email-Contact-blue?style=for-the-badge"></a>
-  <a href="https://www.linkedin.com/in/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"></a>
   <a href="https://github.com/a-vaan"><img src="https://img.shields.io/badge/GitHub-a--vaan-black?style=for-the-badge&logo=github"></a>
+  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"></a>
 </p>
 
 ---
